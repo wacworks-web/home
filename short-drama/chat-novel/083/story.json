@@ -1,0 +1,27 @@
+{
+  "theme": "warm",
+  "header": "ユウスケ",
+  "status_time": "21:30",
+  "cover": ["出産祝い50万を", "夫の母が持ち帰り、", "返ってこない。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "出産祝い、合計50万円。", "hold": 2.4},
+    {"side": "narr", "text": "夫の母が「預かる」と持ち帰った。", "hold": 2.6},
+    {"side": "right", "text": "お祝いの50万、返してもらった？", "time": "21:30", "kidoku": true},
+    {"side": "left", "text": "ああ、その話か", "time": "21:33"},
+    {"side": "right", "text": "ベビーカーも買えないんだけど", "time": "21:34", "kidoku": true},
+    {"side": "left", "text": "もう使ったらしい", "time": "21:36"},
+    {"side": "right", "text": "は？何に？", "time": "21:36", "kidoku": true},
+    {"side": "left", "text": "親戚の集まりとか、いろいろ", "time": "21:38"},
+    {"side": "narr", "text": "孫のためのお金が、宴会代に。", "hold": 2.4},
+    {"side": "right", "text": "それ、うちの子へのお祝いだよね", "time": "21:40", "kidoku": true},
+    {"side": "left", "text": "預かってもらってたんだから仕方ない", "time": "21:42"},
+    {"side": "right", "text": "あなたから返してって言って", "time": "21:43", "kidoku": true},
+    {"side": "left", "text": "角が立つから言えない", "time": "21:45"},
+    {"side": "right", "text": "私が言ったら角が立たないの？", "time": "21:46", "kidoku": true},
+    {"side": "left", "text": "まあ、お前なら大丈夫だろ", "time": "21:48"},
+    {"side": "narr", "text": "「預かる」は、返さない合図だった。", "hold": 2.8}
+  ],
+  "end_question": ["消えた出産祝い50万、", "あなたなら取り返す？"]
+}
