@@ -1,0 +1,27 @@
+{
+  "theme": "light",
+  "header": "テツヤ",
+  "status_time": "20:15",
+  "cover": ["冬のボーナス70万、", "入金日の夜に", "全額消えた。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "冬のボーナス、70万円。", "hold": 2.4},
+    {"side": "narr", "text": "入金日の夜、残高はゼロ。", "hold": 2.4},
+    {"side": "right", "text": "ボーナス、もう引き出したの？", "time": "20:15", "kidoku": true},
+    {"side": "left", "text": "ああ、使った", "time": "20:18"},
+    {"side": "right", "text": "は？70万全部？", "time": "20:19", "kidoku": true},
+    {"side": "left", "text": "バイク買った。前から欲しかったやつ", "time": "20:20"},
+    {"side": "right", "text": "ローンのボーナス払いはどうするの", "time": "20:21", "kidoku": true},
+    {"side": "left", "text": "来月の給料でなんとかなるだろ", "time": "20:23"},
+    {"side": "narr", "text": "家のボーナス払いは、30万。", "hold": 2.4},
+    {"side": "right", "text": "30万だよ？なんとかならないよ", "time": "20:25", "kidoku": true},
+    {"side": "left", "text": "俺が稼いだ金だ。文句あるか", "time": "20:27"},
+    {"side": "right", "text": "家のローンは二人のことだよね", "time": "20:28", "kidoku": true},
+    {"side": "left", "text": "たまには自分へのご褒美くらいいいだろ", "time": "20:30"},
+    {"side": "right", "text": "私のご褒美は？", "time": "20:31", "kidoku": true},
+    {"side": "left", "text": "お前は専業だろ、毎日が休みじゃん", "time": "20:33"},
+    {"side": "narr", "text": "その一言は、一生忘れない。", "hold": 2.8}
+  ],
+  "end_question": ["ボーナス70万でバイク、", "あなたなら許せる？"]
+}
