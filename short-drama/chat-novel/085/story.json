@@ -1,0 +1,26 @@
+{
+  "theme": "dark",
+  "header": "カオリ先輩",
+  "status_time": "19:40",
+  "cover": ["忘年会の会費15万、", "幹事の私が", "払ったまま。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "会社の忘年会、総額15万円。", "hold": 2.4},
+    {"side": "narr", "text": "幹事の私が、全額立て替えた。", "hold": 2.4},
+    {"side": "right", "text": "忘年会の会費、まだ10人分未収で", "time": "19:40", "kidoku": true},
+    {"side": "left", "text": "ああ、その件ね", "time": "19:43"},
+    {"side": "right", "text": "先輩から声かけてもらえますか", "time": "19:44", "kidoku": true},
+    {"side": "left", "text": "言いにくいなあ", "time": "19:46"},
+    {"side": "left", "text": "幹事が持つのが慣例だよ？", "time": "19:46"},
+    {"side": "right", "text": "え、15万をですか？", "time": "19:47", "kidoku": true},
+    {"side": "left", "text": "みんな忙しいんだから察して", "time": "19:49"},
+    {"side": "narr", "text": "私の月給の、半分以上。", "hold": 2.4},
+    {"side": "right", "text": "会費制って案内に書いてますよ", "time": "19:51", "kidoku": true},
+    {"side": "left", "text": "細かいこと言うと嫌われるよ", "time": "19:53"},
+    {"side": "right", "text": "じゃあ来年は先輩が幹事で", "time": "19:54", "kidoku": true},
+    {"side": "left", "text": "それは無理。私、先輩だし", "time": "19:56"},
+    {"side": "narr", "text": "「慣例」は、断れない人に生まれる。", "hold": 2.8}
+  ],
+  "end_question": ["忘年会の立て替え15万、", "あなたなら回収する？"]
+}
