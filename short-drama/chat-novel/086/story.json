@@ -1,0 +1,27 @@
+{
+  "theme": "warm",
+  "header": "ケンタ",
+  "status_time": "22:10",
+  "cover": ["カード明細に", "ジュエリー18万。", "私の手元には何も。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "カードの明細に、ジュエリー18万。", "hold": 2.6},
+    {"side": "narr", "text": "結婚10年、プレゼントはゼロ。", "hold": 2.4},
+    {"side": "right", "text": "明細のジュエリー18万って何？", "time": "22:10", "kidoku": true},
+    {"side": "left", "text": "ああ、それな", "time": "22:13"},
+    {"side": "left", "text": "会社の後輩の結婚祝い", "time": "22:13"},
+    {"side": "right", "text": "結婚祝いにジュエリー？", "time": "22:14", "kidoku": true},
+    {"side": "left", "text": "みんなで金出し合ったんだよ", "time": "22:16"},
+    {"side": "right", "text": "なら割り勘の額になるはずだよね", "time": "22:17", "kidoku": true},
+    {"side": "left", "text": "幹事だから一旦立て替えた", "time": "22:19"},
+    {"side": "narr", "text": "後輩の結婚式は、春に終わってる。", "hold": 2.6},
+    {"side": "right", "text": "式って4月に終わってるよね", "time": "22:21", "kidoku": true},
+    {"side": "left", "text": "…細かいな", "time": "22:23"},
+    {"side": "right", "text": "じゃあ領収書見せて", "time": "22:24", "kidoku": true},
+    {"side": "left", "text": "捨てた", "time": "22:26"},
+    {"side": "narr", "text": "夫の鞄に、リボンの小箱。", "hold": 2.4},
+    {"side": "narr", "text": "宛名カードは、知らない名前だった。", "hold": 2.8}
+  ],
+  "end_question": ["明細のジュエリー18万、", "あなたならどう動く？"]
+}
