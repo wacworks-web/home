@@ -1,0 +1,26 @@
+{
+  "theme": "light",
+  "header": "ヒトミ",
+  "status_time": "20:50",
+  "cover": ["家族5人で出席、", "ご祝儀は3万。", "料理代は15万。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "私の結婚式。友人は家族5人で出席。", "hold": 2.6},
+    {"side": "narr", "text": "ご祝儀は、3万円だった。", "hold": 2.4},
+    {"side": "right", "text": "先日は出席ありがとう", "time": "20:50", "kidoku": true},
+    {"side": "right", "text": "1つ確認なんだけど、ご祝儀のこと", "time": "20:50", "kidoku": true},
+    {"side": "left", "text": "ああ、3万ね。相場でしょ？", "time": "20:53"},
+    {"side": "right", "text": "5人分の料理と引き出物で15万で", "time": "20:54", "kidoku": true},
+    {"side": "left", "text": "え、子どもにお金かかるの？", "time": "20:56"},
+    {"side": "right", "text": "お子様膳もコースも頼んだよね", "time": "20:57", "kidoku": true},
+    {"side": "left", "text": "子どもは招待客に入らないでしょ", "time": "20:59"},
+    {"side": "narr", "text": "お子様膳は、1人8000円。", "hold": 2.4},
+    {"side": "right", "text": "席も5つ用意してるんだよ", "time": "21:01", "kidoku": true},
+    {"side": "left", "text": "細かい人だと思わなかった", "time": "21:03"},
+    {"side": "left", "text": "お祝いの気持ちが大事じゃない？", "time": "21:03"},
+    {"side": "right", "text": "その気持ちが3万だったんだね", "time": "21:05", "kidoku": true},
+    {"side": "narr", "text": "友情の値段を、見てしまった。", "hold": 2.8}
+  ],
+  "end_question": ["家族5人でご祝儀3万、", "あなたなら許せる？"]
+}
