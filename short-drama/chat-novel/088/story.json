@@ -1,0 +1,27 @@
+{
+  "theme": "dark",
+  "header": "マナミ",
+  "status_time": "21:20",
+  "cover": ["ママ友に貸した20万。", "催促したら、", "悪者にされた。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "ママ友に貸した、20万円。", "hold": 2.4},
+    {"side": "narr", "text": "半年たっても、返ってこない。", "hold": 2.4},
+    {"side": "right", "text": "この前の20万の件なんだけど", "time": "21:20", "kidoku": true},
+    {"side": "left", "text": "え、まだその話？", "time": "21:23"},
+    {"side": "right", "text": "半年前の約束だったよね", "time": "21:24", "kidoku": true},
+    {"side": "left", "text": "今ちょっと厳しいんだよね", "time": "21:26"},
+    {"side": "narr", "text": "先週、家族でグアムに行っていた。", "hold": 2.6},
+    {"side": "right", "text": "旅行には行けるんだね", "time": "21:28", "kidoku": true},
+    {"side": "left", "text": "それは夫のマイルだから別", "time": "21:30"},
+    {"side": "right", "text": "少しずつでいいから返して", "time": "21:31", "kidoku": true},
+    {"side": "left", "text": "わかったわかった", "time": "21:33"},
+    {"side": "narr", "text": "翌日、グループLINEが静かになった。", "hold": 2.6},
+    {"side": "right", "text": "私のこと、何か言った？", "time": "21:35", "kidoku": true},
+    {"side": "left", "text": "事実しか言ってないけど？", "time": "21:37"},
+    {"side": "left", "text": "お金に細かい人って怖いよね", "time": "21:37"},
+    {"side": "narr", "text": "貸した私が、悪者になった。", "hold": 2.8}
+  ],
+  "end_question": ["ママ友に貸した20万、", "あなたなら諦める？"]
+}
