@@ -1,0 +1,27 @@
+{
+  "theme": "warm",
+  "header": "タカシ",
+  "status_time": "20:40",
+  "cover": ["夫の実家のリフォーム", "100万円、", "払うのはうち。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "夫の実家が、風呂をリフォーム。", "hold": 2.4},
+    {"side": "narr", "text": "費用100万は、なぜかうちが払う。", "hold": 2.6},
+    {"side": "left", "text": "親父の家の風呂、ガタがきてるって", "time": "20:40"},
+    {"side": "left", "text": "100万、うちで出すって言っといた", "time": "20:40"},
+    {"side": "right", "text": "え、相談もなく？", "time": "20:42", "kidoku": true},
+    {"side": "left", "text": "親孝行だろ、普通のこと", "time": "20:44"},
+    {"side": "right", "text": "うちの貯金、全部で250万だよ", "time": "20:45", "kidoku": true},
+    {"side": "left", "text": "親のためなら当然だろ", "time": "20:47"},
+    {"side": "right", "text": "子どもの進学費用はどうするの", "time": "20:48", "kidoku": true},
+    {"side": "left", "text": "それはまた貯めればいい", "time": "20:50"},
+    {"side": "narr", "text": "兄弟は、夫のほかに2人いる。", "hold": 2.4},
+    {"side": "right", "text": "お兄さんたちには相談した？", "time": "20:52", "kidoku": true},
+    {"side": "left", "text": "兄貴たちは住宅ローンで大変だから", "time": "20:54"},
+    {"side": "right", "text": "うちだって家計ギリギリだよ", "time": "20:55", "kidoku": true},
+    {"side": "left", "text": "お前が言うと角が立つから黙ってろ", "time": "20:57"},
+    {"side": "narr", "text": "「親孝行」は、私の我慢でできている。", "hold": 2.8}
+  ],
+  "end_question": ["相談なしの実家に100万、", "あなたなら払う？"]
+}
