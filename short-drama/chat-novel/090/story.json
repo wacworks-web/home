@@ -1,0 +1,26 @@
+{
+  "theme": "light",
+  "header": "アケミさん",
+  "status_time": "20:25",
+  "cover": ["兄の子3人に3万。", "うちの子には", "3千円。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "毎年、兄の子3人にお年玉3万。", "hold": 2.4},
+    {"side": "narr", "text": "うちの子がもらうのは、3千円。", "hold": 2.4},
+    {"side": "right", "text": "今年のお年玉のことなんだけど", "time": "20:25", "kidoku": true},
+    {"side": "left", "text": "ああ、いつもありがとね", "time": "20:28"},
+    {"side": "right", "text": "うちは3人に1万ずつ渡してるよね", "time": "20:29", "kidoku": true},
+    {"side": "left", "text": "子どもの数が違うんだから仕方ないでしょ", "time": "20:31"},
+    {"side": "right", "text": "それでもせめて同額にしない？", "time": "20:32", "kidoku": true},
+    {"side": "left", "text": "3千円でも気持ちでしょ", "time": "20:34"},
+    {"side": "narr", "text": "この10年の差額、約27万円。", "hold": 2.4},
+    {"side": "right", "text": "10年で27万の差になってるよ", "time": "20:36", "kidoku": true},
+    {"side": "left", "text": "計算してるの？怖っ", "time": "20:38"},
+    {"side": "left", "text": "お金のことでガタガタ言わないでよ", "time": "20:38"},
+    {"side": "right", "text": "じゃあ今年からお互いなしにしよう", "time": "20:40", "kidoku": true},
+    {"side": "left", "text": "え、それはうちが損じゃん", "time": "20:42"},
+    {"side": "narr", "text": "「気持ち」は、いつも私の財布から。", "hold": 2.8}
+  ],
+  "end_question": ["お年玉格差10年で27万、", "あなたなら続ける？"]
+}
