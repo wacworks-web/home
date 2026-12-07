@@ -1,0 +1,28 @@
+{
+  "theme": "dark",
+  "header": "ミキ",
+  "status_time": "21:45",
+  "cover": ["夫が愛人に貢いだ", "200万を、", "取り返す。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "夫が愛人に貢いだ額、200万。", "hold": 2.4},
+    {"side": "narr", "text": "家計の口座から、消えていた。", "hold": 2.4},
+    {"side": "right", "text": "初めまして。タクミの妻です", "time": "21:45", "kidoku": true},
+    {"side": "left", "text": "ああ、奥さんですか", "time": "21:48"},
+    {"side": "right", "text": "夫からの200万、返してください", "time": "21:49", "kidoku": true},
+    {"side": "left", "text": "もらったものは返しませんけど", "time": "21:51"},
+    {"side": "right", "text": "あれは家計のお金です", "time": "21:52", "kidoku": true},
+    {"side": "left", "text": "管理できてない奥さんの問題では？", "time": "21:54"},
+    {"side": "narr", "text": "画面の向こうで、笑っている気がした。", "hold": 2.6},
+    {"side": "right", "text": "既婚と知って会ってましたよね", "time": "21:56", "kidoku": true},
+    {"side": "left", "text": "知らなかったですー", "time": "21:58"},
+    {"side": "right", "text": "旅行の写真、結婚指輪見えてたよ", "time": "21:59", "kidoku": true},
+    {"side": "left", "text": "…それが何か？", "time": "22:01"},
+    {"side": "right", "text": "弁護士から改めて連絡させますね", "time": "22:02", "kidoku": true},
+    {"side": "left", "text": "え、ちょっと待って", "time": "22:03"},
+    {"side": "left", "text": "話し合いましょう？", "time": "22:03"},
+    {"side": "narr", "text": "強気の人ほど、早く折れる。", "hold": 2.8}
+  ],
+  "end_question": ["貢がれた200万、", "取り返せると思う？"]
+}
