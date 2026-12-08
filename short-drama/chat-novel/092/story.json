@@ -1,0 +1,26 @@
+{
+  "theme": "warm",
+  "header": "サトシ",
+  "status_time": "19:55",
+  "cover": ["年末ジャンボ100万、", "夫「俺のもの」", "家計で買ったのに。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "年末ジャンボで、100万円当選。", "hold": 2.4},
+    {"side": "narr", "text": "買ったのは、家計の3000円。", "hold": 2.4},
+    {"side": "left", "text": "宝くじ、100万当たった！", "time": "19:55"},
+    {"side": "right", "text": "すごい！家計に入れようね", "time": "19:57", "kidoku": true},
+    {"side": "left", "text": "は？俺が買ったんだけど", "time": "19:59"},
+    {"side": "right", "text": "買ったお金は家計費だよね", "time": "20:00", "kidoku": true},
+    {"side": "left", "text": "選んだのは俺。運も俺のもの", "time": "20:02"},
+    {"side": "right", "text": "外れてた時の3000円は誰の損？", "time": "20:03", "kidoku": true},
+    {"side": "left", "text": "それは家計の経費だろ", "time": "20:05"},
+    {"side": "narr", "text": "当たりは夫のもの、外れは家計。", "hold": 2.4},
+    {"side": "right", "text": "都合よすぎない？", "time": "20:07", "kidoku": true},
+    {"side": "left", "text": "車の頭金にするって決めたから", "time": "20:09"},
+    {"side": "right", "text": "勝手に決めないでよ", "time": "20:10", "kidoku": true},
+    {"side": "left", "text": "文句あるなら自分でも買えば？", "time": "20:12"},
+    {"side": "narr", "text": "「運も俺のもの」は、忘れない。", "hold": 2.8}
+  ],
+  "end_question": ["家計で買った宝くじ100万、", "誰のものだと思う？"]
+}
