@@ -1,0 +1,28 @@
+{
+  "theme": "light",
+  "header": "マモル",
+  "status_time": "21:05",
+  "cover": ["香典が10万足りない。", "疑われたのは、", "管理した私。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "夫の父の葬儀。香典は約150万。", "hold": 2.4},
+    {"side": "narr", "text": "集計したら、10万足りなかった。", "hold": 2.4},
+    {"side": "left", "text": "親戚がざわついてる", "time": "21:05"},
+    {"side": "left", "text": "香典、管理してたのお前だよな", "time": "21:05"},
+    {"side": "right", "text": "私が疑われてるってこと？", "time": "21:07", "kidoku": true},
+    {"side": "left", "text": "そうは言ってないけど", "time": "21:09"},
+    {"side": "right", "text": "記帳と封筒、全部照合したよ", "time": "21:10", "kidoku": true},
+    {"side": "left", "text": "でも現金は合わないんだろ？", "time": "21:12"},
+    {"side": "narr", "text": "芳名帳と封筒は、全て保管してある。", "hold": 2.6},
+    {"side": "right", "text": "記帳は52件、封筒も52枚ある", "time": "21:14", "kidoku": true},
+    {"side": "right", "text": "叔父さんの封筒だけ中身がないの", "time": "21:15", "kidoku": true},
+    {"side": "left", "text": "え？", "time": "21:17"},
+    {"side": "right", "text": "本人に確認してもらえる？", "time": "21:18", "kidoku": true},
+    {"side": "narr", "text": "翌日、叔父から「忘れてた」と10万。", "hold": 2.6},
+    {"side": "left", "text": "悪かった。疑って", "time": "21:20"},
+    {"side": "right", "text": "謝る相手、私だけじゃないよね", "time": "21:22", "kidoku": true},
+    {"side": "narr", "text": "疑いは、親戚中に広まった後だった。", "hold": 2.8}
+  ],
+  "end_question": ["濡れ衣の香典10万、", "あなたなら許せる？"]
+}
