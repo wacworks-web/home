@@ -1,0 +1,26 @@
+{
+  "theme": "dark",
+  "header": "ヨシコ会長",
+  "status_time": "20:35",
+  "cover": ["子ども会クリスマス会、", "費用が2倍。", "業者は会長の身内。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "子ども会のクリスマス会、予算20万。", "hold": 2.6},
+    {"side": "narr", "text": "例年の、2倍の金額だった。", "hold": 2.4},
+    {"side": "right", "text": "クリスマス会の見積もり見ました", "time": "20:35", "kidoku": true},
+    {"side": "right", "text": "ケータリング15万は高くないですか", "time": "20:35", "kidoku": true},
+    {"side": "left", "text": "いいお店なのよ", "time": "20:38"},
+    {"side": "right", "text": "例年は仕出しで7万でしたよね", "time": "20:39", "kidoku": true},
+    {"side": "left", "text": "今年は特別にしたくて", "time": "20:41"},
+    {"side": "narr", "text": "業者の名前に、見覚えがあった。", "hold": 2.4},
+    {"side": "right", "text": "この業者、会長の弟さんのお店では", "time": "20:43", "kidoku": true},
+    {"side": "left", "text": "…それが何か問題ある？", "time": "20:45"},
+    {"side": "right", "text": "相見積もりは取りましたか？", "time": "20:46", "kidoku": true},
+    {"side": "left", "text": "私に任されてるんだからいいの！", "time": "20:48"},
+    {"side": "right", "text": "総会で報告させてもらいますね", "time": "20:49", "kidoku": true},
+    {"side": "left", "text": "ちょっと、大げさにしないでよ", "time": "20:51"},
+    {"side": "narr", "text": "会費は、みんなの財布から。", "hold": 2.8}
+  ],
+  "end_question": ["身内発注で費用2倍、", "あなたなら黙ってる？"]
+}
