@@ -1,0 +1,27 @@
+{
+  "theme": "warm",
+  "header": "オサム",
+  "status_time": "20:20",
+  "cover": ["夫が勝手に保証人。", "友人は逃げて、", "請求は300万。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "夫宛てに、督促状が届いた。", "hold": 2.4},
+    {"side": "narr", "text": "請求額は、300万円。", "hold": 2.4},
+    {"side": "right", "text": "この封筒、何？督促状って", "time": "20:20", "kidoku": true},
+    {"side": "left", "text": "ああ、それか", "time": "20:23"},
+    {"side": "left", "text": "ヤマダの借金の保証人になってた", "time": "20:23"},
+    {"side": "right", "text": "は？聞いてないよ", "time": "20:24", "kidoku": true},
+    {"side": "left", "text": "言ったら反対するだろ", "time": "20:26"},
+    {"side": "right", "text": "当たり前でしょ。でヤマダさんは？", "time": "20:27", "kidoku": true},
+    {"side": "left", "text": "連絡が取れない", "time": "20:29"},
+    {"side": "narr", "text": "友人は、家族ごと消えていた。", "hold": 2.4},
+    {"side": "right", "text": "保証人って代わりに払うことだよ", "time": "20:31", "kidoku": true},
+    {"side": "left", "text": "友達を信じただけだ", "time": "20:33"},
+    {"side": "right", "text": "その信頼の値段が300万なんだよ", "time": "20:34", "kidoku": true},
+    {"side": "left", "text": "分割にしてもらうから…", "time": "20:36"},
+    {"side": "right", "text": "子どもの学資保険には手をつけないで", "time": "20:37", "kidoku": true},
+    {"side": "narr", "text": "「信じただけ」が、一番高くつく。", "hold": 2.8}
+  ],
+  "end_question": ["無断で保証人の300万、", "あなたならどうする？"]
+}
