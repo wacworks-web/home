@@ -1,0 +1,27 @@
+{
+  "theme": "light",
+  "header": "リエ",
+  "status_time": "21:15",
+  "cover": ["式の2週間前に", "家族4人ドタキャン。", "キャンセル料12万。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "式の2週間前、従姉妹が欠席連絡。", "hold": 2.6},
+    {"side": "narr", "text": "家族4人分、キャンセル料12万。", "hold": 2.4},
+    {"side": "left", "text": "ごめん、やっぱり行けなくなった", "time": "21:15"},
+    {"side": "right", "text": "え、式まであと2週間だよ？", "time": "21:17", "kidoku": true},
+    {"side": "left", "text": "子どもの行事が入っちゃって", "time": "21:19"},
+    {"side": "right", "text": "料理も引き出物も確定してるの", "time": "21:20", "kidoku": true},
+    {"side": "left", "text": "仕方ないじゃん", "time": "21:22"},
+    {"side": "right", "text": "キャンセル料、4人分で12万なの", "time": "21:23", "kidoku": true},
+    {"side": "left", "text": "それはそっちの都合でしょ", "time": "21:25"},
+    {"side": "narr", "text": "招待状の返事は「出席」だった。", "hold": 2.4},
+    {"side": "right", "text": "半分だけでも負担してもらえない？", "time": "21:27", "kidoku": true},
+    {"side": "left", "text": "親戚なのにお金取るの？", "time": "21:29"},
+    {"side": "left", "text": "ケチな花嫁って言われるよ？", "time": "21:29"},
+    {"side": "right", "text": "ドタキャンの方が非常識だと思う", "time": "21:31", "kidoku": true},
+    {"side": "left", "text": "もう行かないからいいけど", "time": "21:33"},
+    {"side": "narr", "text": "席は4つ、空いたまま埋まらない。", "hold": 2.8}
+  ],
+  "end_question": ["ドタキャン料12万、", "請求するのは非常識？"]
+}
