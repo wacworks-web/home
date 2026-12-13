@@ -1,0 +1,28 @@
+{
+  "theme": "dark",
+  "header": "シゲル",
+  "status_time": "21:50",
+  "cover": ["単身赴任の家賃7万、", "会社負担なのに", "2年送金していた。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "単身赴任の夫へ、毎月7万送金。", "hold": 2.4},
+    {"side": "narr", "text": "2年間で、168万円。", "hold": 2.4},
+    {"side": "right", "text": "家賃のことで聞きたいんだけど", "time": "21:50", "kidoku": true},
+    {"side": "left", "text": "ん？どうした", "time": "21:53"},
+    {"side": "right", "text": "会社の家賃負担、全額って本当？", "time": "21:54", "kidoku": true},
+    {"side": "left", "text": "誰に聞いたんだよ", "time": "21:56"},
+    {"side": "right", "text": "同僚の奥さんと話す機会があって", "time": "21:57", "kidoku": true},
+    {"side": "left", "text": "あの人は役職が違うから", "time": "21:59"},
+    {"side": "narr", "text": "総務に確認した。全社員一律だった。", "hold": 2.6},
+    {"side": "right", "text": "総務にも確認したよ。一律だって", "time": "22:01", "kidoku": true},
+    {"side": "left", "text": "勝手に会社に電話したのか？", "time": "22:03"},
+    {"side": "right", "text": "毎月の7万、何に使ってたの", "time": "22:04", "kidoku": true},
+    {"side": "left", "text": "生活費だよ。向こうは物価が高い", "time": "22:06"},
+    {"side": "right", "text": "来週、そっちに行くね", "time": "22:07", "kidoku": true},
+    {"side": "left", "text": "え、来なくていい", "time": "22:09"},
+    {"side": "left", "text": "部屋が散らかってるから", "time": "22:09"},
+    {"side": "narr", "text": "慌てる理由は、家賃ではない気がした。", "hold": 2.8}
+  ],
+  "end_question": ["消えた送金168万、", "あなたなら突き止める？"]
+}
