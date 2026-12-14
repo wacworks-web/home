@@ -1,0 +1,27 @@
+{
+  "theme": "warm",
+  "header": "タダシ",
+  "status_time": "20:10",
+  "cover": ["介護費月14万は私。", "なのに遺産は、", "きっちり半分。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "父の介護費用、月14万円。", "hold": 2.4},
+    {"side": "narr", "text": "払っているのは、私だけ。", "hold": 2.4},
+    {"side": "right", "text": "施設の費用のことで相談なんだけど", "time": "20:10", "kidoku": true},
+    {"side": "left", "text": "ああ、いくらだっけ", "time": "20:13"},
+    {"side": "right", "text": "月14万。半年で84万払ってる", "time": "20:14", "kidoku": true},
+    {"side": "left", "text": "大変だな", "time": "20:16"},
+    {"side": "right", "text": "兄さんにも半分お願いしたくて", "time": "20:17", "kidoku": true},
+    {"side": "left", "text": "うちは子どもの塾代がかかるから", "time": "20:19"},
+    {"side": "right", "text": "うちにも子どもはいるんだよ", "time": "20:20", "kidoku": true},
+    {"side": "left", "text": "長男だけど金は出せない", "time": "20:22"},
+    {"side": "narr", "text": "遺産の話では「長男だから」と言う。", "hold": 2.6},
+    {"side": "right", "text": "この前、相続の話はしてたよね", "time": "20:24", "kidoku": true},
+    {"side": "left", "text": "それとこれとは別だろ", "time": "20:26"},
+    {"side": "right", "text": "介護した人が多くもらうべきだよね", "time": "20:27", "kidoku": true},
+    {"side": "left", "text": "財産は法律通り半分ずつだ", "time": "20:29"},
+    {"side": "narr", "text": "「長男」は、都合のいい時だけ。", "hold": 2.8}
+  ],
+  "end_question": ["介護は私・遺産は半分、", "あなたなら納得できる？"]
+}
