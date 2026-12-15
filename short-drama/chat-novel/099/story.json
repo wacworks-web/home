@@ -1,0 +1,28 @@
+{
+  "theme": "light",
+  "header": "カスミ",
+  "status_time": "19:30",
+  "cover": ["出産祝いに集めた10万。", "渡されたのは、", "3万だった。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "同僚の出産祝いに、1人5千円。", "hold": 2.4},
+    {"side": "narr", "text": "20人分で、10万円集まった。", "hold": 2.4},
+    {"side": "right", "text": "お祝いの件、ちょっといい？", "time": "19:30", "kidoku": true},
+    {"side": "left", "text": "ん？なに？", "time": "19:33"},
+    {"side": "right", "text": "ミウラさんからお礼を言われたの", "time": "19:34", "kidoku": true},
+    {"side": "left", "text": "よかったね", "time": "19:36"},
+    {"side": "right", "text": "「3万のカタログギフト」って", "time": "19:37", "kidoku": true},
+    {"side": "left", "text": "うん、それが？", "time": "19:39"},
+    {"side": "right", "text": "集まったのは10万だよね", "time": "19:40", "kidoku": true},
+    {"side": "left", "text": "ああ、残りは経費", "time": "19:42"},
+    {"side": "right", "text": "経費って何に7万も？", "time": "19:43", "kidoku": true},
+    {"side": "left", "text": "ラッピングとか送料とか手数料", "time": "19:45"},
+    {"side": "narr", "text": "ラッピングは、店の無料サービス。", "hold": 2.6},
+    {"side": "right", "text": "領収書見せてもらえる？", "time": "19:47", "kidoku": true},
+    {"side": "left", "text": "そんなの取ってないよ", "time": "19:49"},
+    {"side": "left", "text": "疑うなんて感じ悪い", "time": "19:49"},
+    {"side": "narr", "text": "感じが悪いのは、どっちだろう。", "hold": 2.8}
+  ],
+  "end_question": ["消えたお祝い金7万、", "あなたなら追及する？"]
+}
