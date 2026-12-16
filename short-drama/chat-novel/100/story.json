@@ -1,0 +1,27 @@
+{
+  "theme": "dark",
+  "header": "ヒロユキ",
+  "status_time": "20:45",
+  "cover": ["葬儀費用200万はうち。", "香典150万は", "山分けしろと兄。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "夫の父の葬儀、費用は200万。", "hold": 2.4},
+    {"side": "narr", "text": "喪主のうちが、全額負担した。", "hold": 2.4},
+    {"side": "left", "text": "香典の件だけどさ", "time": "20:45"},
+    {"side": "left", "text": "150万あったろ。3等分な", "time": "20:45"},
+    {"side": "right", "text": "葬儀費用はうちが全額ですよ", "time": "20:47", "kidoku": true},
+    {"side": "left", "text": "喪主が出すのが筋だろ", "time": "20:49"},
+    {"side": "right", "text": "200万です。香典は費用に充てます", "time": "20:50", "kidoku": true},
+    {"side": "left", "text": "それとこれとは別だって", "time": "20:52"},
+    {"side": "narr", "text": "兄たちは、受付すらしなかった。", "hold": 2.4},
+    {"side": "right", "text": "お義兄さんは何を負担しました？", "time": "20:54", "kidoku": true},
+    {"side": "left", "text": "俺たちは参列してやっただろ", "time": "20:56"},
+    {"side": "right", "text": "差し引きうちはマイナス50万です", "time": "20:57", "kidoku": true},
+    {"side": "left", "text": "細かい計算するなよ。家族だろ", "time": "20:59"},
+    {"side": "right", "text": "では費用も3等分にしましょう", "time": "21:00", "kidoku": true},
+    {"side": "left", "text": "それは喪主の役目だって言ってんだろ", "time": "21:02"},
+    {"side": "narr", "text": "「家族」の計算は、いつも一方通行。", "hold": 2.8}
+  ],
+  "end_question": ["香典150万の山分け要求、", "あなたなら従う？"]
+}
