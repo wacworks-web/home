@@ -1,0 +1,27 @@
+{
+  "theme": "warm",
+  "header": "カツヤ",
+  "status_time": "21:35",
+  "cover": ["帰省費10万は", "夫の実家だけ。", "私の実家は3年ゼロ。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "年末の帰省、夫の実家に5日間。", "hold": 2.4},
+    {"side": "narr", "text": "毎年かかる費用は、約10万円。", "hold": 2.4},
+    {"side": "right", "text": "帰省のことで相談なんだけど", "time": "21:35", "kidoku": true},
+    {"side": "left", "text": "ああ、30日から4泊な", "time": "21:38"},
+    {"side": "right", "text": "今年はうちの実家にも2泊したい", "time": "21:39", "kidoku": true},
+    {"side": "left", "text": "は？遠いし金かかるだろ", "time": "21:41"},
+    {"side": "right", "text": "あなたの実家には10万かけてるよ", "time": "21:42", "kidoku": true},
+    {"side": "left", "text": "長男が帰るのは当たり前だろ", "time": "21:44"},
+    {"side": "narr", "text": "私の実家は、3年帰っていない。", "hold": 2.4},
+    {"side": "right", "text": "うちの親、孫に3年会ってないの", "time": "21:46", "kidoku": true},
+    {"side": "left", "text": "ビデオ通話あるじゃん", "time": "21:48"},
+    {"side": "right", "text": "お年玉も手土産もそっちの実家だけ", "time": "21:49", "kidoku": true},
+    {"side": "left", "text": "文句ばっかりだな", "time": "21:51"},
+    {"side": "left", "text": "じゃあ帰省費用、お前が出せば？", "time": "21:51"},
+    {"side": "right", "text": "私のパート代も家計なんだけど", "time": "21:53", "kidoku": true},
+    {"side": "narr", "text": "「家族」の実家は、1つじゃない。", "hold": 2.8}
+  ],
+  "end_question": ["帰省は夫の実家だけ10万、", "あなたなら従う？"]
+}
