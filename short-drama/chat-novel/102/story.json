@@ -1,0 +1,27 @@
+{
+  "theme": "light",
+  "header": "ユタカ",
+  "status_time": "22:05",
+  "cover": ["夫のゲーム課金、", "半年で40万円。", "7回目の「減らす」。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "カードの明細が、おかしい。", "hold": 2.4},
+    {"side": "narr", "text": "謎の請求、半年で40万円。", "hold": 2.4},
+    {"side": "right", "text": "明細のアプリ請求、これ何？", "time": "22:05", "kidoku": true},
+    {"side": "left", "text": "ああ、アプリとか", "time": "22:08"},
+    {"side": "right", "text": "毎月6万もアプリ？", "time": "22:09", "kidoku": true},
+    {"side": "left", "text": "仕事で使うやつもあるし", "time": "22:11"},
+    {"side": "right", "text": "明細開いたらゲームばかりだよ", "time": "22:12", "kidoku": true},
+    {"side": "left", "text": "勝手に見るなよ", "time": "22:14"},
+    {"side": "narr", "text": "課金先は、全部同じゲームだった。", "hold": 2.6},
+    {"side": "right", "text": "半年で40万って正気？", "time": "22:16", "kidoku": true},
+    {"side": "left", "text": "ガチャは今だけのイベントなんだよ", "time": "22:18"},
+    {"side": "right", "text": "子どものクリスマス代も削ったのに", "time": "22:19", "kidoku": true},
+    {"side": "left", "text": "来月から減らすから", "time": "22:21"},
+    {"side": "right", "text": "先月も同じこと言ってたよね", "time": "22:22", "kidoku": true},
+    {"side": "left", "text": "今度こそ本当だって", "time": "22:24"},
+    {"side": "narr", "text": "「今度こそ」は、7回目だった。", "hold": 2.8}
+  ],
+  "end_question": ["半年で課金40万の夫、", "あなたならどうする？"]
+}
