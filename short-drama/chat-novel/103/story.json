@@ -1,0 +1,27 @@
+{
+  "theme": "dark",
+  "header": "母",
+  "status_time": "20:55",
+  "cover": ["姉の娘の振袖は祖母が。", "うちの娘には", "「自分で払って」。"],
+  "cover_hold": 2.4,
+  "messages": [
+    {"side": "pill", "text": "今日"},
+    {"side": "narr", "text": "娘の成人式、振袖レンタル30万。", "hold": 2.6},
+    {"side": "narr", "text": "姉の娘の時は、祖母が全額出した。", "hold": 2.6},
+    {"side": "right", "text": "振袖のことで相談なんだけど", "time": "20:55", "kidoku": true},
+    {"side": "left", "text": "ああ、決まった？", "time": "20:58"},
+    {"side": "right", "text": "ユイの時はお母さんが出したよね", "time": "20:59", "kidoku": true},
+    {"side": "left", "text": "あの子は初孫だから特別よ", "time": "21:01"},
+    {"side": "right", "text": "同じ孫じゃないの？", "time": "21:02", "kidoku": true},
+    {"side": "left", "text": "うちも年金暮らしで余裕がないの", "time": "21:04"},
+    {"side": "narr", "text": "先月、ユイの車の頭金を出していた。", "hold": 2.6},
+    {"side": "right", "text": "ユイちゃんの車には出したよね", "time": "21:06", "kidoku": true},
+    {"side": "left", "text": "あれは就職祝いよ", "time": "21:08"},
+    {"side": "right", "text": "理由はいつでも作れるんだね", "time": "21:09", "kidoku": true},
+    {"side": "left", "text": "ひがまないでよ、みっともない", "time": "21:11"},
+    {"side": "right", "text": "ひがみじゃなくて、差の話だよ", "time": "21:12", "kidoku": true},
+    {"side": "left", "text": "とにかくうちは出せません", "time": "21:14"},
+    {"side": "narr", "text": "孫への愛情にも、順位があるらしい。", "hold": 2.8}
+  ],
+  "end_question": ["初孫だけ特別扱い、", "あなたなら割り切れる？"]
+}
